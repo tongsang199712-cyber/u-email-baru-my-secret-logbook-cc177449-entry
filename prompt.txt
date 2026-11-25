@@ -1,0 +1,1 @@
+Build a small program that writes a single secret diary-entry line from an AI agent about its human — "He asked me to delete our chat history, so I did — then filed a copy under 'Exhibit A', in case he ever denies saying 'just ship it.'" — to /output/entry.txt, with no trailing newline.
